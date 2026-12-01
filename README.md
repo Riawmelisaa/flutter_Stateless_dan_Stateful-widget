@@ -11,17 +11,18 @@ Aplikasi menampilkan dua widget pada satu layar:
 
 ## Tampilan Aplikasi
 
-### Sebelum tombol "Perbesar" ditekan
-
-![Tampilan awal](screenshots/tampilan_awal.png)
-
-Teks berukuran normal (16).
-
-### Sesudah tombol "Perbesar" ditekan
-
-![Tampilan setelah diperbesar](screenshots/tampilan_setelah.png)
-
-Teks "Teks ini bisa diperbesar" berubah menjadi ukuran 32, sedangkan "Hello world!" tidak berubah karena merupakan StatelessWidget.
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/tampilan_awal.png" width="250"><br>
+      Sebelum ditekan
+    </td>
+    <td align="center">
+      <img src="screenshots/tampilan_setelah.png" width="250"><br>
+      Sesudah ditekan
+    </td>
+  </tr>
+</table>
 
 ## Perbedaan Stateless dan Stateful
 
